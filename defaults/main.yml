@@ -1,0 +1,4 @@
+---
+mgntINT: "NOT_SET"
+vrf_name: "NOT_SET"
+nxos_get_mgnt_vrf_debug: true
